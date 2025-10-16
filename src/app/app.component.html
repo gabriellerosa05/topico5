@@ -1,0 +1,26 @@
+  <!-- ----------------------    PROPETY BINDING   -------------------------------------- -->
+
+<!-- // USAR [] PARA FICAR DINÂMICO -->
+<input id="meu-input" [value]="inputText" [type]="inputType" [disabled]="isDisabled" />
+
+<br />
+<!-- //após ação do click button é habilitado/desabilitado  -->
+<button (click)="enableInput()">Habilitar</button>
+<button (click)="disableInput()">Desabilitar</button>
+
+<br />
+
+<button (click)="setPasswordTypeInput()">Senha</button>
+<button (click)="setTextTypeInput()">Texto</button>
+
+<br />
+
+<!-- //só altera da direita pra esquerda.  -->
+<button (click)="logInputText()">Log</button>
+<br />
+
+<!-- //  ---------------------------------------------------------------------------------------------- -->
+
+
+<!-- -----------------------------------EVENT BINDING-------------------------------------- -->
+
